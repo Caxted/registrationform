@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "282862538673",
+    "project_id": "registrationapp-98768",
+    "storage_bucket": "registrationapp-98768.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:282862538673:android:f4588f05394299f61ab790",
+        "android_client_info": {
+          "package_name": "com.example.registration_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "282862538673-p52v34v568jjqfdk7r25uks7otrams5b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZDmHCH0Lpw3mnROS8PiL-5QGfLY0PX_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "282862538673-p52v34v568jjqfdk7r25uks7otrams5b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
